@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PerfumeStoreLK | Discover Your Signature Scent</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- ================= HEADER ================= -->
+<header class="top-bar">
+    <div class="container flex-between">
+        <h1 class="logo">PerfumeStoreLK</h1>
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#cart" class="cart-icon">Cart <span id="cartCount">0</span></a>
+        </nav>
+        <button class="hamburger" id="hamburger">☰</button>
+    </div>
+</header>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="hero">
+    <div class="hero-overlay">
+        <h2 class="hero-title">Discover Your Signature Scent</h2>
+        <p class="hero-sub">Luxury perfumes delivered across Sri Lanka</p>
+        <div class="hero-btns">
+            <a href="#shop" class="btn gold">Shop Now</a>
+            <a href="#about" class="btn outline">Our Story</a>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Perfumes -->
+<section class="featured container">
+    <h3 class="section-title">Featured Perfumes</h3>
+    <div class="card-grid" id="featuredGrid"></div>
+</section>
+
+<!-- Reviews -->
+<section class="reviews container">
+    <h3 class="section-title">What Our Customers Say</h3>
+    <div class="review-slider" id="reviewSlider"></div>
+</section>
+
+<!-- ================= SHOP ================= -->
+<section id="shop" class="shop container">
+    <h3 class="section-title">Shop Perfumes</h3>
+
+    <!-- Filters -->
+    <div class="filters">
+        <input type="search" id="searchBar" placeholder="Search perfume...">
+        <select id="genderFilter">
+            <option value="all">All</option>
+            <option value="men">Men</option>
+            <option value="women">Women</option>
+            <option value="unisex">Unisex</option>
+        </select>
+        <select id="priceFilter">
+            <option value="all">Price</option>
+            <option value="0-5000">LKR 0 - 5 000</option>
+            <option value="5001-15000">LKR 5 001 - 15 000</option>
+            <option value="15001-999999">LKR 15 000+</option>
+        </select>
+    </div>
+
+    <!-- Products -->
+    <div class="card-grid" id="shopGrid"></div>
+</section>
+
+<!-- ================= PRODUCT DETAILS (Modal) ================= -->
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="modal-body" id="modalBody"></div>
+    </div>
+</div>
+
+<!-- ================= CART ================= -->
+<section id="cart" class="cart container">
+    <h3 class="section-title">Your Cart</h3>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+        <strong>Total: LKR <span id="cartTotal">0</span></strong>
+        <button class="btn gold" onclick="alert('Demo checkout')">Checkout</button>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="about container">
+    <h3 class="section-title">About PerfumeStoreLK</h3>
+    <p>Founded in Colombo, we curate the world’s most luxurious fragrances and bring them to your doorstep anywhere in Sri Lanka. Our mission is to help every Sri Lankan find the scent that tells their story.</p>
+    <div class="why-box">
+        <h4>Why choose us?</h4>
+        <ul>
+            <li>100% authentic perfumes</li>
+            <li>Island-wide cash on delivery</li>
+            <li>Free shipping on orders above LKR 10 000</li>
+            <li>24/7 WhatsApp support</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact container">
+    <h3 class="section-title">Contact Us</h3>
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message" rows="4" required></textarea>
+        <button type="submit" class="btn gold">Send Message</button>
+    </form>
+    <div class="contact-extra">
+        <a href="https://wa.me/94771234567" target="_blank" class="btn whatsapp">WhatsApp Us</a>
+        <p>Email: hello@perfumestorelk.lk</p>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div>
+            <h4>Follow Us</h4>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+    </div>
+    <p class="copyright">© 2026 PerfumeStoreLK | Developed by Olan Fernando</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
